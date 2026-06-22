@@ -1,0 +1,20 @@
+# Byte / cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Data / model artifacts
+*.pt
+*.bin
+*.ckpt
+*.npy
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
